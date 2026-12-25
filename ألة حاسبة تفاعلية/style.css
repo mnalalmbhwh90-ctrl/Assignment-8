@@ -1,0 +1,175 @@
+* {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #13131f;
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            justify-content: space-between;
+        }
+        header {
+            background-color: #191a28;
+            padding: 20px 40px;
+            border-bottom: 2px solid #f5b915;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header-title h1 {
+            color: #f5b915;
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+
+        .header-title p {
+            color: #a0a3bd;
+            font-size: 14px;
+        }
+        main {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 30px 15px;
+            flex: 1;
+        }
+
+        .calculator {
+            background-color: #1c1e2d;
+            border: 1px solid #2b2e42;
+            border-radius: 20px;
+            padding: 25px;
+            width: 340px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+        }
+
+        .calc-label {
+            text-align: center;
+            color: #f5b915;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+        .display {
+            background-color: #13141f;
+            border: 1px solid #2b2e42;
+            border-radius: 12px;
+            height: 85px;
+            padding: 15px 20px;
+            margin-bottom: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            align-items: flex-end;
+            overflow: hidden;
+            direction: ltr;
+        }
+
+        #previous-operand {
+            color: #888ba6;
+            font-size: 14px;
+            min-height: 20px;
+        }
+
+        #current-operand {
+            color: #ffffff;
+            font-size: 32px;
+            font-weight: bold;
+            word-wrap: break-word;
+            word-break: break-all;
+        }
+        .buttons {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+            direction: ltr;
+        }
+
+        button {
+            height: 55px;
+            border: none;
+            border-radius: 12px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            color: #ffffff;
+            background-color: #26293b;
+        }
+
+        button:hover {
+            filter: brightness(1.2);
+            transform: translateY(-2px);
+        }
+
+        button:active {
+            transform: translateY(0);
+        }
+        .btn-danger {
+            background-color: #46232c;
+            color: #ff5e6c;
+        }
+
+        .btn-operator {
+            background-color: #3d3525;
+            color: #f5b915;
+            font-size: 20px;
+        }
+
+        .span-two {
+            grid-column: span 2;
+        }
+
+        .btn-equals {
+            grid-column: span 2;
+            background-color: #f5b915;
+            color: #13131f;
+            font-size: 22px;
+        }
+        .shortcuts-box {
+            background-color: #191a28;
+            border: 1px solid #2b2e42;
+            border-radius: 12px;
+            padding: 18px 25px;
+            margin-top: 30px;
+            max-width: 750px;
+            width: 100%;
+            line-height: 1.8;
+        }
+
+        .shortcuts-box h3 {
+            color: #f5b915;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+
+        .shortcuts-box p {
+            color: #b0b3c6;
+            font-size: 13px;
+        }
+
+        kbd {
+            background-color: #2b2e42;
+            color: #ffffff;
+            padding: 2px 7px;
+            border-radius: 5px;
+            font-family: monospace;
+            font-size: 12px;
+            border: 1px solid #3f435e;
+        }
+        footer {
+            background-color: #191a28;
+            text-align: center;
+            padding: 15px;
+            color: #7c809b;
+            font-size: 13px;
+            border-top: 1px solid #2b2e42;
+        }

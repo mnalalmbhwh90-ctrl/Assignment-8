@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المهمة 01 - آلة حاسبة تفاعلية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+    <header>
+        <div class="header-title">
+            <h1>المهمة 01 - آلة حاسبة تفاعلية</h1>
+            <p>الأسبوع 08 — أساسيات JavaScript</p>
+        </div>
+    </header>
+
+    <main>
+        <div class="calculator">
+            <div class="calc-label">آلة حاسبة بلغة JAVASCRIPT</div>
+            
+            <div class="display">
+                <div id="previous-operand"></div>
+                <div id="current-operand">0</div>
+            </div>
+
+            <div class="buttons">
+                <button class="btn-danger" onclick="clearAll()">C</button>
+                <button class="btn-danger" onclick="deleteLast()">⌫</button>
+                <button class="btn-operator" onclick="appendPercent()">%</button>
+                <button class="btn-operator" onclick="chooseOperation('÷')">÷</button>
+
+                <button onclick="appendNumber('7')">7</button>
+                <button onclick="appendNumber('8')">8</button>
+                <button onclick="appendNumber('9')">9</button>
+                <button class="btn-operator" onclick="chooseOperation('×')">×</button>
+                <button onclick="appendNumber('4')">4</button>
+                <button onclick="appendNumber('5')">5</button>
+                <button onclick="appendNumber('6')">6</button>
+                <button class="btn-operator" onclick="chooseOperation('-')">−</button>
+                <button onclick="appendNumber('1')">1</button>
+                <button onclick="appendNumber('2')">2</button>
+                <button onclick="appendNumber('3')">3</button>
+                <button class="btn-operator" onclick="chooseOperation('+')">+</button>
+                <button class="span-two" onclick="appendNumber('0')">0</button>
+                <button onclick="appendNumber('.')">.</button>
+                <div></div> 
+                <button class="btn-equals" onclick="compute()">=</button>
+            </div>
+        </div>
+        <div class="shortcuts-box">
+            <h3>اختصارات لوحة المفاتيح</h3>
+            <p>
+                استخدم <kbd>0–9</kbd> لإدخال الأرقام، و <kbd>+ − * /</kbd> للعمليات الحسابية، و 
+                <kbd>Enter</kbd> أو <kbd>=</kbd> لحساب النتيجة، و <kbd>Escape</kbd> للمسح، و 
+                <kbd>Backspace</kbd> لحذف آخر رقم.
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        جامعة الأقصى – تصميم وإدارة مواقع الإنترنت 1
+    </footer>
+<script src="script.js"></script>
+   </body>
+   </html>
+       
